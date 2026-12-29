@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.12] - 2026-12-29
+
+### Changed
+
+- Clear the npm audit and Trivy advisories on main (#23)
+
+## [2.0.11] - 2026-08-31
+
+### Changed
+
+- Send the changelog to main by pull request
+
 ## [2.0.10] - 2026-08-31
 
 ### Changed
@@ -176,6 +188,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Remove Hinode references and clean up unused dependencies
 - Remove redundant commitlint dev dependencies
 
+[2.0.12]: https://github.com/stephen-masters/velostevie/compare/v2.0.11..v2.0.12
+[2.0.11]: https://github.com/stephen-masters/velostevie/compare/v2.0.10..v2.0.11
 [2.0.10]: https://github.com/stephen-masters/velostevie/compare/v2.0.9..v2.0.10
 [2.0.9]: https://github.com/stephen-masters/velostevie/compare/v2.0.8..v2.0.9
 [2.0.8]: https://github.com/stephen-masters/velostevie/compare/v2.0.7..v2.0.8
